@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealPrice Friday — Black Friday Deal Finder: Verified All-Time Lows &amp; Cross-Store Price Checks</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY &middot; CYBER MONDAY &middot; CHECKED 28 NOV 2026</p>
+    <h1>RealPrice Friday</h1>
+    <p class="sub">Anti-MSRP inflation intelligence: every deal verified tonight, every all-time low
+    flagged, every price checked against other stores. If the discount is fake, we say so.</p>
+    <div id="stats" class="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="toolbar" aria-label="Find a deal">
+    <input id="q" type="search" placeholder="Search a product, brand or store&hellip;" autocomplete="off">
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+    <select id="store" aria-label="Store"><option value="">All stores</option></select>
+    <select id="disc" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sig" aria-label="Signal">
+      <option value="">Any signal</option>
+      <option value="NEW LOW">NEW LOW only</option>
+      <option value="STRONG">STRONG only</option>
+      <option value="FAIR">FAIR only</option>
+      <option value="ROUTINE">ROUTINE only</option>
+    </select>
+    <select id="sort" aria-label="Sort by">
+      <option value="pct">Biggest % off</option>
+      <option value="save">Biggest saving ($)</option>
+      <option value="low">Lowest price</option>
+      <option value="high">Highest price</option>
+    </select>
+  </section>
+  <p id="count" class="count"></p>
+
+  <section id="compare" class="compare" aria-label="Cross-store price checks"></section>
+
+  <section aria-label="Deals">
+    <h2 id="gridTitle">Verified deals</h2>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="flagged" class="flagged" aria-label="Flagged deals"></section>
+
+  <section class="method" aria-label="How we checked">
+    <h2>How we checked</h2>
+    <ol>
+      <li><strong>Read, never guessed.</strong> Every price on this page was read on the evening of
+      28 Nov 2026 (WIB) from a deals source that names the store — The Shortcut, TechSpot, WIRED,
+      Tom&rsquo;s Guide, CNET, Slickdeals, Benzinga and others. The source is named on each card.</li>
+      <li><strong>Signal, not hype.</strong> NEW LOW means a source reports the lowest price yet.
+      STRONG is 40% or more off the usual price, FAIR is 15&ndash;39%, ROUTINE is under 15%.</li>
+      <li><strong>Cross-store check.</strong> Where the same product sells at several stores, we
+      list every store&rsquo;s price side by side and mark the cheapest. A deal that is cheaper
+      elsewhere is not a win.</li>
+      <li><strong>Fake-deal flag.</strong> Where a &ldquo;was&rdquo; price looks inflated against the
+      product&rsquo;s real selling history, the deal is flagged below instead of celebrated.</li>
+      <li><strong>Store page is the final word.</strong> Prices move fast on Black Friday weekend.
+      Check the store link before you buy; what the store shows beats what we saw tonight.</li>
+    </ol>
+    <p class="fine">All prices in US dollars. &ldquo;Was&rdquo; is the source&rsquo;s usual / comparison
+    price at check time. Checked 28 Nov 2026, evening WIB. RealPrice Friday is an independent
+    deal board, not affiliated with any store or brand shown.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>RealPrice Friday &mdash; verified Black Friday &amp; Cyber Monday deals, checked 28 Nov 2026.</p>
+</footer>
+</body>
+</html>
